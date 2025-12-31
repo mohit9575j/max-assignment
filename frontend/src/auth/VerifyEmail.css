@@ -1,0 +1,22 @@
+.verify-container {
+  max-width: 420px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.verify-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #16a34a; /* green success */
+  margin-bottom: 12px;
+}
+
+.verify-text {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
